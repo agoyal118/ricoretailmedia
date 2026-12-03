@@ -9,10 +9,9 @@ import { PageIntro } from '@/components/PageIntro'
 import { PageLinks } from '@/components/PageLinks'
 import { SectionIntro } from '@/components/SectionIntro'
 import { StatList, StatListItem } from '@/components/StatList'
-import imageConnorMirabelli from '@/images/team/connor-mirabelli.png'
 import imageEnricoMirabelli from '@/images/team/enrico-mirabelli.jpg'
 import imageMattMarneris from '@/images/team/matt-marneris.jpg'
-import imageArpitGoyal from '@/images/team/arpit-goyal.png'
+import imageMarieStravinskas from '@/images/team/marie-stravinskas.webp'
 import { loadCaseStudies } from '@/lib/mdx'
 
 function Culture() {
@@ -68,14 +67,13 @@ const team = [
         image: { src: imageMattMarneris },
       },
       {
-        name: 'Connor Mirabelli',
-        role: 'Account Coordinator',
-        image: { src: imageConnorMirabelli },
+        name: 'Marie (Emmy) Stravinskas',
+        role: 'Manager',
+        image: { src: imageMarieStravinskas },
       },
       {
-        name: 'Arpit Goyal',
-        role: 'Senior Analyst',
-        image: { src: imageArpitGoyal },
+        name: 'Lauren Ropp',
+        role: 'Analyst',
       },
     ],
   },
@@ -103,11 +101,19 @@ function Team() {
                     <li key={person.name}>
                       <FadeIn>
                         <div className="group relative overflow-hidden rounded-3xl bg-neutral-100">
-                          <Image
-                            alt=""
-                            {...person.image}
-                            className="h-96 w-full object-cover grayscale transition duration-500 motion-safe:group-hover:scale-105"
-                          />
+                          {person.image ? (
+                            <Image
+                              alt=""
+                              {...person.image}
+                              className="h-96 w-full object-cover grayscale transition duration-500 motion-safe:group-hover:scale-105"
+                            />
+                          ) : (
+                            <div className="flex h-96 w-full items-center justify-center bg-gradient-to-b from-neutral-200 to-neutral-400 transition duration-500 motion-safe:group-hover:scale-105">
+                              <span className="font-display text-7xl font-semibold text-white/80">
+                                {person.name.charAt(0)}
+                              </span>
+                            </div>
+                          )}
                           <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-black to-black/0 to-40% p-6">
                             <p className="font-display text-base/6 font-semibold tracking-wide text-white">
                               {person.name}

@@ -11,13 +11,13 @@ import { Testimonial } from '@/components/Testimonial'
 import imageServicesHero from '@/images/homeServices.jpg'
 import logoDude from '@/images/clients/logoDudeWhite.webp'
 import logoHBD from '@/images/clients/logoHBDTransparent.png'
-import logoBark from '@/images/clients/logoBarkDark.png'
+import logoCheers from '@/images/clients/logoCheersWhite.png'
 import logoHoneyPot from '@/images/clients/logoHoneyPotDark.png'
 import logoPlantTherapy from '@/images/clients/logoPlantTherapyDark.png'
 import logoSaltStick from '@/images/clients/logoSaltStickDark.png'
 import logoFillos from '@/images/clients/logoFillos.svg'
 import logoAN from '@/images/clients/logoANWhite.png'
-import logoRottenWhite from '@/images/clients/rotten-logo-white.png'
+import logoBiena from '@/images/clients/logoBiena.png'
 import { loadCaseStudies } from '@/lib/mdx'
 import logoCostco from '@/images/retailers/traditional/logoCostcoTrans.png'
 import logoKroger from '@/images/retailers/traditional/logoKroger.webp'
@@ -37,11 +37,11 @@ const clients = [
   ['Hustle Butter', logoHBD],
   [`Fillo's`, logoFillos],
   ['Absolutely Natural', logoAN],
-  ['Bark', logoBark],
+  ['Cheers', logoCheers],
   ['Honey Pot', logoHoneyPot],
   ['Plant Therapy', logoPlantTherapy],
   ['Salt Stick', logoSaltStick],
-  ['Rotten Candy', logoRottenWhite],
+  ['Biena', logoBiena],
 ]
 
 const traditionalRetailers = [

@@ -11,13 +11,13 @@ import { PageIntro } from '@/components/PageIntro'
 import { Testimonial } from '@/components/Testimonial'
 import logoDude from '@/images/clients/logoDudeBlack.jpg'
 import logoHBD from '@/images/clients/logoHBDTransparent.png'
-import logoBark from '@/images/clients/logoBarkLight.png'
+import logoCheers from '@/images/clients/logoCheersBlue.png'
 import logoHoneyPot from '@/images/clients/logoHoneyPotLight.svg'
 import logoPlantTherapy from '@/images/clients/logoPlantTherapyLight.png'
 import logoSaltStick from '@/images/clients/logoSaltStickLight.webp'
 import logoFillos from '@/images/clients/logoFillos.svg'
 import logoAN from '@/images/clients/logoANDark.png'
-import logoRottenLight from '@/images/clients/rotten-logo.png'
+import logoBiena from '@/images/clients/logoBiena.png'
 import { formatDate } from '@/lib/formatDate'
 import { loadCaseStudies } from '@/lib/mdx'
 
@@ -94,14 +94,14 @@ function CaseStudies({ caseStudies }) {
 
 const clients = [
   ['DudeWipes', logoDude],
-  ['Bark', logoBark],
+  ['Cheers', logoCheers],
   ['Honey Pot', logoHoneyPot],
   ['Plant Therapy', logoPlantTherapy],
   ['Salt Stick', logoSaltStick],
   ['Hustle Butter', logoHBD],
   [`Fillo's`, logoFillos],
   ['Absolutely Natural', logoAN],
-  ['Rotten Candy', logoRottenLight],
+  ['Biena', logoBiena],
 ]
 
 function Clients() {
