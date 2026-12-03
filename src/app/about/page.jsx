@@ -12,6 +12,7 @@ import { StatList, StatListItem } from '@/components/StatList'
 import imageEnricoMirabelli from '@/images/team/enrico-mirabelli.jpg'
 import imageMattMarneris from '@/images/team/matt-marneris.jpg'
 import imageMarieStravinskas from '@/images/team/marie-stravinskas.webp'
+import imageLaurenRopp from '@/images/team/lauren-ropp.jpg'
 import { loadCaseStudies } from '@/lib/mdx'
 
 function Culture() {
@@ -74,6 +75,7 @@ const team = [
       {
         name: 'Lauren Ropp',
         role: 'Analyst',
+        image: { src: imageLaurenRopp },
       },
     ],
   },
