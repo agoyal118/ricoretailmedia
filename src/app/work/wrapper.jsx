@@ -34,7 +34,7 @@ export default async function CaseStudyLayout({ caseStudy, children }) {
                       <dt className="font-semibold">Year</dt>
                       <dd>
                         <time dateTime={caseStudy.date.split('-')[0]}>
-                          {caseStudy.date.split('-')[0]}
+                          {caseStudy.date.split('-')[0]}-Present
                         </time>
                       </dd>
                     </div>

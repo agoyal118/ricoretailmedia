@@ -170,7 +170,7 @@ function CaseStudies({ caseStudies }) {
                     dateTime={caseStudy.date.split('-')[0]}
                     className="font-semibold"
                   >
-                    {caseStudy.date.split('-')[0]}
+                    {caseStudy.date.split('-')[0]}-Present
                   </time>
                   <span className="text-neutral-300" aria-hidden="true">
                     /

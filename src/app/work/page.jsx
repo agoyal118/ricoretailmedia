@@ -18,7 +18,6 @@ import logoSaltStick from '@/images/clients/logoSaltStickLight.webp'
 import logoFillos from '@/images/clients/logoFillos.svg'
 import logoAN from '@/images/clients/logoANDark.png'
 import logoBiena from '@/images/clients/logoBiena.png'
-import { formatDate } from '@/lib/formatDate'
 import { loadCaseStudies } from '@/lib/mdx'
 
 function CaseStudies({ caseStudies }) {
@@ -52,7 +51,7 @@ function CaseStudies({ caseStudies }) {
                     </p>
                     <p className="text-sm text-neutral-950 lg:mt-2">
                       <time dateTime={caseStudy.date}>
-                        {formatDate(caseStudy.date)}
+                        {caseStudy.date.split('-')[0]}-Present
                       </time>
                     </p>
                   </div>
